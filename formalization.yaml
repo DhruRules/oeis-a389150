@@ -1,0 +1,63 @@
+version: v0.4
+project:
+  name: "The eleven terms of OEIS A389150"
+  description: >-
+    Exactly eleven positive nonprimes n satisfy gcd(d²−1,n)>1 for every proper
+    positive divisor d of n. Exactly four of them, 6, 30, 42 and 1722, are
+    midpoints of twin primes. We prove completeness by descent on the largest
+    prime factor and verify the resulting finite tree in Lean.
+  authors: ["DhruRules"]
+  responsible_maintainers: ["DhruRules"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A51", "11B83"]
+sources:
+  - title: "OEIS A389150, positive nonprimes with the proper-divisor gcd condition"
+    id: "https://oeis.org/A389150"
+    type: "other"
+    relationship: "independently-proves"
+    contributors:
+      - name: "Juri-Stepan Gerasimov"
+        role: "posed the questions and listed the eleven terms and four twin-prime midpoints"
+      - name: "Robert Israel"
+        role: "proved squarefreeness and divisibility results and recorded a search bound"
+  - title: "OEIS A014574, midpoints of twin primes"
+    id: "https://oeis.org/A014574"
+    relationship: "background"
+related_formalizations: []
+status:
+  scope: "The solution module proves both equivalences for every natural number."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6"]
+      framework: "Codex"
+      tool_setup: "Lean 4, Mathlib, and an independent Python arithmetic verifier."
+      prompting_notes: "Dhruvik Patel selected the OEIS question and directed the investigation."
+  notes: >-
+    OpenAI Codex developed the argument, drafted the manuscript and Lean proofs
+    and wrote the arithmetic verifier. Dhruvik Patel reviewed and checked most
+    proof steps and is sharing the derivation, written proof and formalization.
+fidelity:
+  divergences: >-
+    For positive n, a natural divisor d of n is automatically positive. The
+    formal statement therefore quantifies over all natural divisors d < n.
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Dhruvik Patel reviewed and checked most proof steps. Lean and an independent arithmetic verifier checked the results."
+alignment:
+  namespace: "A389150"
+  statements:
+    - source: "Gerasimov's finiteness question in OEIS A389150."
+      lean: "A389150.classification"
+      module: "A389150"
+      status: "proved"
+    - source: "The intersection with OEIS A014574 recorded in OEIS A389150."
+      lean: "A389150.twin_prime_intersection"
+      module: "A389150"
+      status: "proved"

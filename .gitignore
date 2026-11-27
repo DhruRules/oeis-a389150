@@ -1,0 +1,7 @@
+.lake/
+__pycache__/
+output/*.zip
+output/pdf/A389150-proof.pdf
+oeis-update.txt
+prior-publication-check.txt
+release-notes.txt

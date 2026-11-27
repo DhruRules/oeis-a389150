@@ -1,0 +1,13 @@
+The eleven terms of OEIS A389150
+Copyright 2026 Dhruvik Patel
+
+The manuscript, including the text and table in output/pdf/A389150-Patel.pdf,
+is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+The full license is available at
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Please attribute the manuscript to Dhruvik Patel and retain its account of
+the contributions of OpenAI Codex. Cite the version used and note any changes.
+The Lean, Python and other repository files are covered by the Apache License,
+Version 2.0 in LICENSE. The manuscript license also covers the manuscript
+text embedded in the PDF-generation script.
