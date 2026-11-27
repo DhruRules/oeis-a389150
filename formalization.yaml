@@ -6,13 +6,18 @@ project:
     positive divisor d of n. Exactly four of them, 6, 30, 42 and 1722, are
     midpoints of twin primes. We prove completeness by descent on the largest
     prime factor and verify the resulting finite tree in Lean.
-  authors: ["DhruRules"]
-  responsible_maintainers: ["DhruRules"]
+  authors: ["Dhruvik Patel"]
+  responsible_maintainers: ["Dhruvik Patel"]
   license: "Apache-2.0"
 classification:
   arxiv: ["math.NT"]
   msc2020: ["11A51", "11B83"]
 sources:
+  - title: "The eleven terms of OEIS A389150"
+    id: "https://doi.org/10.5281/zenodo.24607484"
+    type: "paper"
+    authors: ["Dhruvik Patel"]
+    relationship: "formalizes"
   - title: "OEIS A389150, positive nonprimes with the proper-divisor gcd condition"
     id: "https://oeis.org/A389150"
     type: "other"
