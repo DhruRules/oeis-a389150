@@ -30,7 +30,8 @@ The manuscript contains the descent proof and all neighbor factorizations.
 ## Verification
 
 The statements of record are `A389150.classification` and
-`A389150.twin_prime_intersection`. Lean 4.33.1 checks both proofs using
+`A389150.twin_prime_intersection`. The first release was checked with
+Lean 4.33.1. The Palomar project targets Lean 4.35.0-rc2. The proofs use
 `propext`, `Classical.choice`, and `Quot.sound`.
 [Read the Lean proofs](A389150.lean).
 
